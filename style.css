@@ -1,0 +1,10 @@
+body{margin:0;background:#081316;color:#d9e3e1;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 22px}
+h1{font:400 34px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.08em;margin:0;text-transform:uppercase;color:#f0e6d2}
+h1 span{display:block;color:#e0b87a;font-size:20px;letter-spacing:.04em;text-transform:none;font-style:italic;margin-top:4px}
+.sub{margin-top:12px;color:#e0b87a;font:700 12px/1.5 "Courier New",ui-monospace,monospace;letter-spacing:.24em;text-transform:uppercase}
+h2{color:#e0b87a;font:700 13px/1.4 "Courier New",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;margin-top:40px;border-bottom:1px solid #24424a;padding-bottom:6px}
+a{color:#e0b87a}
+.card{background:#d9e3e1;color:#0b1419;border-radius:2px;padding:16px 18px;margin:12px 0}
+.card a{color:#7a4f14}
+footer{margin-top:52px;color:#6d8288;font:13px/1.5 "Courier New",ui-monospace,monospace;letter-spacing:.08em}
